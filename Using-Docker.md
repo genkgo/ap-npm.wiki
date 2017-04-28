@@ -27,7 +27,7 @@ ap-npm is running
 We recommend to run the ap-npm server using a mounted volume:
 
 ```
-docker run -p <port>:4444 -d ap-npm -v <host-storage-dir>:/ap-npm
+docker run -p <port>:4444 -d ap-npm -v <host-storage-dir>:/apnpm
 ```
 
-If you ever want to update ap-npm, this will make it easier to migrate data used by ap-npm as it is stored on the host system.
+If you ever want to update ap-npm, this will make it easier to migrate data used by ap-npm as it is stored on the host system. Also using your own authentication methods, ssl and your own config file is much easier when using mounted storage.
