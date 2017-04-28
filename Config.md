@@ -5,7 +5,7 @@ Storage and ssl directories are subdirectories of workDir.
 
 **Notes:** 
 - The path to the auth-adapter is not a sub-path. 
-- If you are going to use Docker then leave the workDir at `"/ap-npm"`
+- If you are going to use Docker then leave the workDir at `"/ap-npm"` and [mount a folder from your host filesystem](https://github.com/genkgo/ap-npm/wiki/Using-Docker).
 
 ```
 {
