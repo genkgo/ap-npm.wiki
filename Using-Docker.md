@@ -1,0 +1,31 @@
+Setup the config in `src/config.js`, run the following command to build the image:
+
+```
+docker build -t ap-npm .
+```
+
+##### Running the docker image
+Run the following command to start your image:
+
+```
+docker run -p <port>:4444 -d ap-npm
+```
+
+This will start the ap-npm server on the given port, to test if ap-npm is running:
+```
+curl http://localhost:<port> 
+```
+should return: 
+
+```
+ap-npm is running
+```
+
+##### Using mounted storage
+We recommend to run the ap-npm server using a mounted volume:
+
+```
+docker run -p <port>:4444 -d ap-npm -v <host-storage-dir>:/ap-npm
+```
+
+If you ever want to update ap-npm, this will make it easier to migrate data used by ap-npm as it is stored on the host system.
