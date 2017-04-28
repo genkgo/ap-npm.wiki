@@ -10,3 +10,11 @@ Note: `npm login` is an alias for `npm adduser`. When implementing your own auth
 
 #### userRemove
 Takes in username and password and tries to remove the user. This has not been implemented yet in ap-npm. The function should work with the local auth-methods, but npm does not have a command to remove users from a registry. We might implement a route to allow this feature to be used outside of npm in the future, but for now it is not used yet. 
+
+## Implementing your own
+- Create a new file with a class which implements the above mentioned methods. 
+- Change the import statement for 'Method' in `/src/auth/index.js` to the file you just created. 
+
+If everything was implemented correctly your version of ap-npm should now use your own auth-methods.
+
+(**Note:** everything in `/src/auth/` is gitignored by default) 
