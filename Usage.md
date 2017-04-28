@@ -1,13 +1,17 @@
-`npm start -- <command> <options>`
+`npm start -- [command] [options]` or `./bin/ap-npm [command] [options]`
 
 #### Commands
 ```
-serve|s       start listening
-     --port         overwrite used port
-     --storage      overwrite storage location
-     --ssl          enable ssl
-     --sslkey       overwrite ssl key location
-     --sslcert      overwrite ssl cert location
+  Usage: ap-npm [command] [options]
+
+  Commands:
+    serve|s [options]   serve ap-npm
+      Options:
+        -h, --help    output usage information
+        -c, --config  config file to use
+
+  Options:
+    -h, --help  output usage information
 ```
 (Note: above options can also be set in /src/config.js)
 
