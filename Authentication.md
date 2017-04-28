@@ -1,6 +1,6 @@
-Currently ap-npm has a simple implementation of a local auth-method. This was implemented just for testing purposes and although it works, it is not considered very safe (it uses sha256) and we recommend implementing your own. Using, for example, an API to verify users.
+Currently ap-npm has a simple implementation of a local auth-method. This was implemented just for testing purposes and although it works, it is not considered very safe and we recommend implementing your own. Using, for example, an API to verify users.
 
-The file **method.js** in `/src/auth/` has three methods:
+## The authentication system in ap-npm has three methods:
 #### userLogin
 Takes in username, password and email and verifies user. Returns true or false to route.
 #### userAdd
@@ -13,8 +13,24 @@ Takes in username and password and tries to remove the user. This has not been i
 
 ## Implementing your own
 - Create a new file with a class which implements the above mentioned methods. 
-- Change the import statement for 'Method' in `/src/auth/index.js` to the file you just created. 
+- In the config file point auth.adapter to your created auth class file.
 
 If everything was implemented correctly your version of ap-npm should now use your own auth-methods.
 
-(**Note:** everything in `/src/auth/` is gitignored by default) 
+### Template
+
+```
+export default class {
+  constructor(config) {
+    this.settings = config.auth;
+  }
+
+  userLogin(username, password, email) {
+  }
+
+  userAdd(username, password, email) {
+  }
+
+  userRemove(username, password) {
+  }
+```
