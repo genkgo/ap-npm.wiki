@@ -6,6 +6,7 @@
 
   Commands:
     serve|s [options]   serve ap-npm
+
       Options:
         -h, --help    output usage information
         -c, --config  config file to use
