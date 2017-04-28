@@ -1,0 +1,13 @@
+## Authentication in ap-npm
+Currently ap-npm has a simple implementation of a local auth-method. This was implemented just for testing purposes and although it works, it is not considered very safe (it uses sha256) and we recommend implementing your own. Using, for example, an API to verify users.
+
+The file **method.js** in `/src/auth/` has three methods:
+#### userLogin
+Takes in username, password and email and verifies user. Returns true or false to route.
+#### userAdd
+Takes in username, password and email and tries to create the user. Returns true or false to route.
+
+Note: `npm login` is an alias for `npm adduser`. When implementing your own auth-methods, just let userAdd return false if you manage your users elsewhere.
+
+#### userRemove
+Takes in username and password and tries to remove the user. This has not been implemented yet in ap-npm. The function should work with the local auth-methods, but npm does not have a command to remove users from a registry. We might implement a route to allow this feature to be used outside of npm in the future, but for now it is not used yet. 
