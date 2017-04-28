@@ -14,6 +14,8 @@ Takes in username and password and tries to remove the user. This has not been i
 ## Implementing your own
 - Create a new file with a class which implements the above mentioned methods. 
 - In the config file point auth.adapter to your created auth class file.
+- Once you are done run `npm install -g babel-cli babel-preset-es2015 babel-preset-stage-2` as we need to convert the auth file to pre-ES6.
+-  Run `babel- --presets es2015,stage-2 'your-auth-file.js' -d 'output-folder'`, this file will be usable by ap-npm.
 
 If everything was implemented correctly your version of ap-npm should now use your own auth-methods.
 
