@@ -1,4 +1,6 @@
-Setup the config in `src/config.js`, run the following command to build the image:
+**Please setup a [config.json](https://github.com/genkgo/ap-npm/wiki/Config) before using docker.**
+
+Command to build the image:
 
 ```
 docker build -t ap-npm .
