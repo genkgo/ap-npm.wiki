@@ -1,4 +1,3 @@
-## Authentication in ap-npm
 Currently ap-npm has a simple implementation of a local auth-method. This was implemented just for testing purposes and although it works, it is not considered very safe (it uses sha256) and we recommend implementing your own. Using, for example, an API to verify users.
 
 The file **method.js** in `/src/auth/` has three methods:
