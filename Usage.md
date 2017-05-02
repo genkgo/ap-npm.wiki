@@ -2,16 +2,17 @@
 
 #### Commands
 ```
-  Usage: ap-npm [command] [options]
+  Usage: ap-npm [options] [command]
+
 
   Commands:
-    serve|s [options]   serve ap-npm
 
-      Options:
-        -h, --help    output usage information
-        -c, --config  config file to use
+    serve|s [options]   serve ap-npm
+    set <prop> <value>  sets default config property
+    init                init a npm project using ap-npm config
 
   Options:
+
     -h, --help  output usage information
 ```
 (Note: above options can also be set in /src/config.js)
