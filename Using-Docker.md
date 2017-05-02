@@ -1,6 +1,19 @@
-**Please setup a [config.json](https://github.com/genkgo/ap-npm/wiki/Config) before using docker.**
+### Please setup a [config.json](https://github.com/genkgo/ap-npm/wiki/Config) before using ap-npm with Docker
 
-Command to build the image:
+## [ap-npm on Docker Cloud](https://cloud.docker.com/swarm/meirbon/repository/docker/meirbon/ap-npm/general)
+
+## Installing from Docker Cloud
+#### Pull image
+```
+docker pull meirbon/ap-npm
+```
+#### Start server
+```
+docker run -p <port>:4444 -v <host-storage-folder>:/apnpm -d meirbon/ap-npm
+```
+
+## Building Docker image from source
+#### Build the image:
 
 ```
 docker build -t ap-npm .
