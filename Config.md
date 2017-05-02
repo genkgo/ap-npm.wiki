@@ -8,7 +8,7 @@
 ```
 
 Use the following template to create your config.json file.
-Storage and ssl directories are subdirectories of workDir.
+Storage is a subdirectory of workDir.
 
 **Notes:** 
 - The path to the auth-adapter is not a sub-path. 
@@ -22,11 +22,10 @@ Storage and ssl directories are subdirectories of workDir.
   "storage": {
     "directory": "/storage"
   },
-
   "port": 4444,
-
+  "hostname": "localhost",
   "auth": {
-    "adapter": "/apnpm/auth",
+    "adapter": "/auth/json-db",
     "users": {
       "canPublish": true,
       "canAccess": true
