@@ -1,5 +1,3 @@
-`npm start -- [command] [options]` or `./bin/ap-npm [command] [options]`
-
 #### Commands
 ```
   Usage: ap-npm [options] [command]
