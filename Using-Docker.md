@@ -9,7 +9,7 @@ docker pull meirbon/ap-npm
 ```
 #### Start server
 ```
-docker run -p <port>:4444 -v <host-storage-folder>:/apnpm -d meirbon/ap-npm
+docker run -p <port>:4444 -v <host-storage-folder>:/ap-npm -d meirbon/ap-npm
 ```
 
 ## Building Docker image from source
