@@ -15,14 +15,14 @@ Storage is a subdirectory of workDir.
 - If you are going to use Docker then leave the workDir at `"/ap-npm"` and [mount a folder from your host filesystem](https://github.com/genkgo/ap-npm/wiki/Using-Docker).
 
 ## Template
-```
+``` json
 {
     "workDir": "/ap-npm",
     "storage": {
         "directory": "/storage"
     },
     "port": 4444,
-    "hostname": "localhost",
+    "hostname": "0.0.0.0",
     "proxyEnabled": false,
     "proxyUrl": "https://registry.npmjs.org",
     "auth": {
@@ -42,3 +42,5 @@ Storage is a subdirectory of workDir.
     }
 }
 ```
+
+**Note: leave the hostname for what it is for now. Changing this doesn't work yet.**
