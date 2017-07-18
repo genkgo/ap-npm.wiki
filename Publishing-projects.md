@@ -1,3 +1,8 @@
+### Using ap-npm to set your config
+Running: `ap-npm init` in your project folder (run this after running `npm init`) will add the hostname from your global config as the publishConfig-registry to your project.
+
+
+### Manual config
 Publishing projects to ap-npm can be done using the following command:
 ```
 npm publish --registry=http(s)://hostname:port`
